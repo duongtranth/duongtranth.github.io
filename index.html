@@ -37,7 +37,8 @@
     section { scroll-margin-top: 1.5em; }
     #research-projects p { margin: 0 0 .68em; }
     #research-interests p { text-wrap: balance; }
-    address span { color: #999; padding: 0 .33em; }
+    address a { white-space: nowrap; }
+    address span { color: #999; padding: 0 .2em; }
     h2 { font-size: 1.36em; margin: 1.1em 0 .38em; }
     p { margin: 0 0 .83em; }
     a { color: #114f97; text-decoration-thickness: 1px; text-underline-offset: .15em; }
@@ -64,6 +65,10 @@
       dl { display: block; }
       dt { margin-top: .75em; font-size: .92em; }
     }
+    @media (max-width: 440px) {
+      address { grid-column: 1 / -1; margin-top: .35em; }
+      header img { grid-row: 1; }
+    }
     @media print {
       body { padding: 0; max-width: none; font-size: 11pt; }
       a { color: inherit; text-decoration: none; }
@@ -84,6 +89,8 @@
     <address>
       <a href="mailto:duongbn4@gmail.com">duongbn4@gmail.com</a><br>
       <a href="https://github.com/duongtranth/CV/blob/main/Tran_The_Duong_CV.pdf">CV (PDF)</a>
+      <span aria-hidden="true">|</span>
+      <a href="https://scholar.google.com/citations?user=JRbWptYAAAAJ&amp;hl=en">Google Scholar</a>
       <span aria-hidden="true">|</span>
       <a href="https://github.com/duongtranth">GitHub</a>
     </address>
