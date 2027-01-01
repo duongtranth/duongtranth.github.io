@@ -33,11 +33,12 @@
     }
     header img { width: 6.8em; height: auto; flex: none; }
     address { font-style: normal; text-align: right; margin-left: auto; align-self: end; }
-    .interests { margin-top: .6em; }
-    .interests h2 { margin-right: .45em; }
-    .interests h2, .interests p { display: inline; font-size: 1em; line-height: inherit; }
+    .pending { color: #555; font-style: italic; }
+    section { scroll-margin-top: 1.5em; }
+    #research-projects p { margin: 0 0 .68em; }
+    #research-interests p { text-wrap: balance; }
     address span { color: #999; padding: 0 .33em; }
-    h2 { font-size: 1.36em; margin: 1.18em 0 .5em; }
+    h2 { font-size: 1.36em; margin: 1.1em 0 .38em; }
     p { margin: 0 0 .83em; }
     a { color: #114f97; text-decoration-thickness: 1px; text-underline-offset: .15em; }
     a:hover, a:focus-visible { color: #8a2b17; }
@@ -59,7 +60,6 @@
       header img { width: clamp(68px, 23vw, 108px); align-self: start; }
       h1 { font-size: clamp(1.25em, 6.5vw, 1.8em); }
       h1 span { font-size: .7em; }
-      .interests h2 { display: block; }
       address { overflow-wrap: anywhere; }
       dl { display: block; }
       dt { margin-top: .75em; font-size: .92em; }
@@ -67,7 +67,7 @@
     @media print {
       body { padding: 0; max-width: none; font-size: 11pt; }
       a { color: inherit; text-decoration: none; }
-      h2 { break-after: avoid; }
+      h2 { break-after: avoid; margin-top: .85em; }
       li, p { break-inside: avoid; }
     }
   </style>
@@ -78,7 +78,7 @@
     <div>
       <h1>Tran The Duong <span lang="vi">Trần Thế Dương</span></h1>
       <a href="https://control.kaist.ac.kr/">Control Lab</a>,
-      <a href="https://ee.kaist.ac.kr/en/">KAIST</a><br>
+      <a href="https://www.kaist.ac.kr/en/">KAIST</a><br>
       Daejeon, South Korea
     </div>
     <address>
@@ -90,44 +90,48 @@
   </header>
 
   <main>
-    <p>I’m a master’s student in Electrical Engineering at KAIST, advised by
-      <a href="https://control.kaist.ac.kr/Professor">Dong Eui Chang</a>.
-      My research focuses on multi-object tracking.</p>
+    <section id="biography">
+      <h2>Biography</h2>
+      <p>I’m a master’s student in Electrical Engineering at KAIST, advised by
+        <a href="https://control.kaist.ac.kr/Professor">Dong Eui Chang</a>.
+        My research focuses on multi-object tracking.</p>
+    </section>
 
-    <section class="interests">
-      <h2>Research interests</h2>
+    <section id="research-interests">
+      <h2>Research Interests</h2>
       <p>Computer vision, probabilistic machine learning, reinforcement learning, robot control.</p>
     </section>
 
-    <section>
-      <h2>Computer vision</h2>
+    <section id="selected-publications">
+      <h2>Selected Publications</h2>
+      <p class="pending">To be added.</p>
+    </section>
+
+    <section id="research-projects">
+      <h2>Research Projects</h2>
       <p><strong>Tracking drones and birds.</strong> For my master’s thesis, I developed BeliefCO,
         a Transformer tracker for small aerial objects. It estimates whether each object is still in view
         and uses a Gaussian mixture to predict where to look for it in the next frame.</p>
 
       <p><strong>Identity association.</strong> I’m interested in how a tracker can tell two people apart
         after one passes in front of the other. I built an online memory that uses earlier observations to correct
-        identity switches and tested it with seven trackers on
-        DanceTrack, SportsMOT, MOT17 and PersonPath22.</p>
+        identity switches and tested it with seven trackers on DanceTrack, SportsMOT, MOT17 and PersonPath22.</p>
+
+      <p><strong>Wheeled biped control.</strong> I designed a model predictive controller that tracks a desired
+        speed subject to state and torque limits. I used Gazebo and Simulink to simulate the robot.</p>
+
+      <p><strong>Risk-sensitive control.</strong> In a course project, a classmate and I modeled wheel slip
+        as a sudden jump in the robot’s state and compared risk-sensitive control with standard iLQG and MPC.</p>
+
+      <p><strong>PX4 flight control.</strong> I wrote a ROS 2 node for PX4 to send position commands
+        and monitor the flight controller’s response.</p>
     </section>
 
-    <section>
-      <h2>Robotics and control</h2>
-      <ul>
-        <li>For a wheeled biped, I designed a model predictive controller that tracks a desired speed
-          subject to state and torque limits. I used Gazebo and Simulink to simulate the robot.</li>
-        <li>In a course project, a classmate and I modeled wheel slip as a sudden jump in the robot’s state
-          and compared risk-sensitive control with standard iLQG and MPC.</li>
-        <li>I wrote a ROS 2 node for PX4
-          to send position commands and monitor the flight controller’s response.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Background</h2>
+    <section id="education-experience">
+      <h2>Education &amp; Experience</h2>
       <dl>
         <dt>2024–present</dt>
-        <dd>M.S. student in Electrical Engineering, KAIST</dd>
+        <dd>M.S. student in <a href="https://ee.kaist.ac.kr/en/">Electrical Engineering</a>, KAIST</dd>
         <dt>2023–2024</dt>
         <dd>Engineering intern, Viettel Aerospace Institute</dd>
         <dt>2019–2024</dt>
@@ -135,8 +139,8 @@
       </dl>
     </section>
 
-    <section>
-      <h2>Honors &amp; awards</h2>
+    <section id="honors-awards">
+      <h2>Honors &amp; Awards</h2>
       <ul>
         <li>KAIST Scholarship, M.S. program</li>
         <li>Best Graduation Thesis, HUST thesis defense council, February 2024</li>
