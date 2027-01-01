@@ -25,14 +25,17 @@
     }
     header {
       display: flex;
-      justify-content: space-between;
-      align-items: end;
+      align-items: center;
       gap: 1em;
       border-bottom: 1px solid #aaa;
       padding-bottom: 1em;
       margin-bottom: 1.25em;
     }
-    address { font-style: normal; text-align: right; }
+    header img { width: 6.8em; height: auto; flex: none; }
+    address { font-style: normal; text-align: right; margin-left: auto; align-self: end; }
+    .interests { margin-top: .6em; }
+    .interests h2 { margin-right: .45em; }
+    .interests h2, .interests p { display: inline; font-size: 1em; line-height: inherit; }
     address span { color: #999; padding: 0 .33em; }
     h2 { font-size: 1.36em; margin: 1.18em 0 .5em; }
     p { margin: 0 0 .83em; }
@@ -44,12 +47,20 @@
     dl { display: grid; grid-template-columns: auto 1fr; gap: .45em 1.55em; margin: 0; }
     dt { font-variant-numeric: tabular-nums; color: #444; white-space: nowrap; }
     dd { margin: 0; }
+    @media (max-width: 760px) {
+      header { display: grid; grid-template-columns: auto 1fr; gap: .45em 1.1em; }
+      header img { grid-row: 1 / 3; }
+      address { margin: 0; text-align: left; }
+      h1 span { display: block; margin: .18em 0 .55em; }
+    }
     @media (max-width: 640px) {
       body { padding: 1.5em 1.14em 2em; font-size: 16.5px; }
-      header { display: block; }
-      address { margin-top: .65em; text-align: left; }
-      h1 { font-size: 1.8em; }
-      h1 span { display: block; margin: .18em 0 .55em; }
+      header { column-gap: .85em; }
+      header img { width: clamp(68px, 23vw, 108px); align-self: start; }
+      h1 { font-size: clamp(1.25em, 6.5vw, 1.8em); }
+      h1 span { font-size: .7em; }
+      .interests h2 { display: block; }
+      address { overflow-wrap: anywhere; }
       dl { display: block; }
       dt { margin-top: .75em; font-size: .92em; }
     }
@@ -63,6 +74,7 @@
 </head>
 <body>
   <header>
+    <img src="portrait.jpg" alt="Tran The Duong" width="853" height="909">
     <div>
       <h1>Tran The Duong <span lang="vi">Trần Thế Dương</span></h1>
       <a href="https://control.kaist.ac.kr/">Control Lab</a>,
@@ -80,7 +92,12 @@
   <main>
     <p>I’m a master’s student in Electrical Engineering at KAIST, advised by
       <a href="https://control.kaist.ac.kr/Professor">Dong Eui Chang</a>.
-      I work on multi-object tracking. My background is in control theory and robotics.</p>
+      My research focuses on multi-object tracking.</p>
+
+    <section class="interests">
+      <h2>Research interests</h2>
+      <p>Computer vision, probabilistic machine learning, reinforcement learning, robot control.</p>
+    </section>
 
     <section>
       <h2>Computer vision</h2>
@@ -116,6 +133,16 @@
         <dt>2019–2024</dt>
         <dd>B.S. in Automatic Control, <a href="https://hust.edu.vn/en/">Hanoi University of Science and Technology</a></dd>
       </dl>
+    </section>
+
+    <section>
+      <h2>Honors &amp; awards</h2>
+      <ul>
+        <li>KAIST Scholarship, M.S. program</li>
+        <li>Best Graduation Thesis, HUST thesis defense council, February 2024</li>
+        <li>Corporate scholarship for outstanding students, 2023</li>
+        <li>Academic excellence scholarships, HUST, six semesters (2020–2023)</li>
+      </ul>
     </section>
   </main>
 </body>
