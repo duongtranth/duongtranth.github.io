@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tran The Duong | KAIST</title>
+  <meta name="description" content="Tran The Duong, master's student in Electrical Engineering at KAIST. Multi-object tracking, robotics and control.">
+  <style>
+    body {
+      max-width: 46em;
+      margin: 0 auto;
+      padding: 2.7em 1.4em 3em;
+      background: white;
+      color: #202020;
+      font: 17px/1.49 Georgia, "Times New Roman", serif;
+    }
+    h1, h2 { line-height: 1.2; color: #111; }
+    h1 { font-size: 2em; margin: 0 0 .3em; }
+    h1 span {
+      display: inline-block;
+      font-size: .59em;
+      font-weight: normal;
+      color: #545454;
+      margin-left: .35em;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 1em;
+      border-bottom: 1px solid #aaa;
+      padding-bottom: 1em;
+      margin-bottom: 1.25em;
+    }
+    address { font-style: normal; text-align: right; }
+    address span { color: #999; padding: 0 .33em; }
+    h2 { font-size: 1.36em; margin: 1.18em 0 .5em; }
+    p { margin: 0 0 .83em; }
+    a { color: #114f97; text-decoration-thickness: 1px; text-underline-offset: .15em; }
+    a:hover, a:focus-visible { color: #8a2b17; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    ul { padding-left: 1.25em; margin: .4em 0 0; }
+    li { padding-left: .15em; margin: 0 0 .55em; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: .45em 1.55em; margin: 0; }
+    dt { font-variant-numeric: tabular-nums; color: #444; white-space: nowrap; }
+    dd { margin: 0; }
+    @media (max-width: 640px) {
+      body { padding: 1.5em 1.14em 2em; font-size: 16.5px; }
+      header { display: block; }
+      address { margin-top: .65em; text-align: left; }
+      h1 { font-size: 1.8em; }
+      h1 span { display: block; margin: .18em 0 .55em; }
+      dl { display: block; }
+      dt { margin-top: .75em; font-size: .92em; }
+    }
+    @media print {
+      body { padding: 0; max-width: none; font-size: 11pt; }
+      a { color: inherit; text-decoration: none; }
+      h2 { break-after: avoid; }
+      li, p { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Tran The Duong <span lang="vi">Trần Thế Dương</span></h1>
+      <a href="https://control.kaist.ac.kr/">Control Lab</a>,
+      <a href="https://ee.kaist.ac.kr/en/">KAIST</a><br>
+      Daejeon, South Korea
+    </div>
+    <address>
+      <a href="mailto:duongbn4@gmail.com">duongbn4@gmail.com</a><br>
+      <a href="https://github.com/duongtranth/CV/blob/main/Tran_The_Duong_CV.pdf">CV (PDF)</a>
+      <span aria-hidden="true">|</span>
+      <a href="https://github.com/duongtranth">GitHub</a>
+    </address>
+  </header>
+
+  <main>
+    <p>I’m a master’s student in Electrical Engineering at KAIST, advised by
+      <a href="https://control.kaist.ac.kr/Professor">Dong Eui Chang</a>.
+      I work on multi-object tracking. My background is in control theory and robotics.</p>
+
+    <section>
+      <h2>Computer vision</h2>
+      <p><strong>Tracking drones and birds.</strong> For my master’s thesis, I developed BeliefCO,
+        a Transformer tracker for small aerial objects. It estimates whether each object is still in view
+        and uses a Gaussian mixture to predict where to look for it in the next frame.</p>
+
+      <p><strong>Identity association.</strong> I’m interested in how a tracker can tell two people apart
+        after one passes in front of the other. I built an online memory that uses earlier observations to correct
+        identity switches and tested it with seven trackers on
+        <a href="https://dancetrack.github.io/">DanceTrack</a>, SportsMOT, MOT17 and PersonPath22.</p>
+    </section>
+
+    <section>
+      <h2>Robotics and control</h2>
+      <ul>
+        <li>For a wheeled biped, I designed a model predictive controller that tracks a desired speed
+          subject to state and torque limits. I used Gazebo and Simulink to simulate the robot.</li>
+        <li>In a course project, a classmate and I modeled wheel slip as a sudden jump in the robot’s state
+          and compared risk-sensitive control with standard iLQG and MPC.</li>
+        <li>I wrote a <a href="https://github.com/duongtranth/offboard_control">ROS 2 node for PX4</a>
+          to send position commands and monitor the flight controller’s response.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Background</h2>
+      <dl>
+        <dt>2024–present</dt>
+        <dd>M.S. student in Electrical Engineering, KAIST</dd>
+        <dt>2023–2024</dt>
+        <dd>Engineering intern, Viettel Aerospace Institute</dd>
+        <dt>2019–2024</dt>
+        <dd>B.S. in Automatic Control, <a href="https://hust.edu.vn/en/">Hanoi University of Science and Technology</a></dd>
+      </dl>
+    </section>
+  </main>
+</body>
+</html>
